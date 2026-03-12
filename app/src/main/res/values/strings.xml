@@ -1,0 +1,39 @@
+<resources>
+    <string name="app_name">eventosYA</string>
+    <string name="login_subtitle">Inicia sesión para continuar</string>
+    <string name="email_label">Correo electrónico</string>
+    <string name="password_label">Contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_or_continue">o continúa con</string>
+    <string name="google_login_button">Continuar con Google</string>
+    <string name="no_account">¿No tienes cuenta?</string>
+    <string name="register_now">Regístrate</string>
+
+    <!-- Registro -->
+    <string name="register_title">Crear cuenta</string>
+    <string name="register_subtitle">Regístrate para descubrir eventos</string>
+    <string name="name_label">Nombre completo</string>
+    <string name="confirm_password_label">Confirmar contraseña</string>
+    <string name="register_button">Registrarse</string>
+    <string name="already_have_account">¿Ya tienes cuenta?</string>
+    <string name="login_now">Inicia sesión</string>
+
+    <!-- Admin -->
+    <string name="nav_events">Eventos</string>
+    <string name="nav_tickets">Tickets</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="admin_title">Administración</string>
+    <string name="create_event">Crear Evento</string>
+    <string name="edit_event">Editar Evento</string>
+    <string name="delete_event">Eliminar Evento</string>
+    <string name="no_events">No hay eventos disponibles</string>
+    <string name="no_tickets">No hay tickets vendidos</string>
+
+    <!-- Perfil -->
+    <string name="profile_title">Mi Perfil</string>
+    <string name="settings_theme">Ajustes de Tema</string>
+    <string name="dynamic_color">Color Dinámico (Android 12+)</string>
+    <string name="high_contrast">Alto Contraste</string>
+    <string name="logout">Cerrar sesión</string>
+</resources>
